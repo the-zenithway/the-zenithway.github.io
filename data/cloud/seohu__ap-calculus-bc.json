@@ -472,5 +472,6 @@
 {"id":"mx0gg4tmppunb1","t":1795873053802,"type":"note","pid":"5CA2","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"분수 계수 주의. (1/4)x^(-2)","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx0goyt89xy1vy","t":1795873465916,"type":"note","pid":"5CA7","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$분모의 미분값인 3으로 나눠야함$ 치환적분 기억하자$$$아니뭐 30자나 적으래$\n$\\int_{a}^{b} k/ax+b \\, dx$=k/a$\\ln(\\left | ax+b\\right|)$+C","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx0gu4g0xd2gw5","t":1795873706496,"type":"note","pid":"5CA11","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$분자에 분모 미분값이 없는데 저 형태면 역탄젠트공식 기억하자$","stuck":"","idea":"","signal":"","ch":"5"},
-{"id":"mx0gx4y48pf6mt","t":1795873847116,"type":"note","pid":"5CA14","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$역사인 공식 기억. 계수는 미지수 기준$","stuck":"","idea":"","signal":"","ch":"5"}
+{"id":"mx0gx4y48pf6mt","t":1795873847116,"type":"note","pid":"5CA14","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$역사인 공식 기억. 계수는 미지수 기준$","stuck":"","idea":"","signal":"","ch":"5"},
+{"id":"mx0hkagusj8wf7","t":1795874927358,"type":"note","pid":"5CA21","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$치환적분!!!$$$아니 글자수 제한 이거 뭔ㅇ데","stuck":"","idea":"","signal":"","ch":"5"}
 ]}
