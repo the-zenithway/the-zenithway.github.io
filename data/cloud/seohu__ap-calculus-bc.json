@@ -476,5 +476,6 @@
 {"id":"mx0hkagusj8wf7","t":1795874927358,"type":"note","pid":"5CA21","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$치환적분!!!$$$아니 글자수 제한 이거 뭔ㅇ데","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx0hwnt2nqmqa0","t":1795875504518,"type":"note","pid":"5CA23","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$사인을 치환해봅시다 $ 용준아 이거 글자수 제한 좀 풀어주렴","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx1ucsz1rlpeuo","t":1795956879277,"type":"note","pid":"5CA26","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$cos(2x)=2cos^2-1$ 공식 기억하고 상황에 맞게 식변형 할 수 있어야 함,치환적분으로 인해서 엑스 계수의 역수 앞으로 나가서 곱해지는거(치환한 문자 미분 생각) 기억하기","stuck":"","idea":"","signal":"","ch":"5"},
-{"id":"mx1umi9ye4hi96","t":1795957331974,"type":"note","pid":"5CA29","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$1/cos=sec,sec^2=tan$기억하기ㅣㅣㅣㅣㅣㅣ","stuck":"","idea":"","signal":"","ch":"5"}
+{"id":"mx1umi9ye4hi96","t":1795957331974,"type":"note","pid":"5CA29","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$1/cos=sec,sec^2=tan$기억하기ㅣㅣㅣㅣㅣㅣ","stuck":"","idea":"","signal":"","ch":"5"},
+{"id":"mx1v9sukzlh7gz","t":1795958418764,"type":"note","pid":"5CA46","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$부분적분 기억하기.두 식이 곱해져있고 한쪽 미분하면 쉬워질 때 사용$","stuck":"","idea":"","signal":"","ch":"5"}
 ]}
