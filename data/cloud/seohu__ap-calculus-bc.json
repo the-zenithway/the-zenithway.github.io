@@ -478,5 +478,6 @@
 {"id":"mx1ucsz1rlpeuo","t":1795956879277,"type":"note","pid":"5CA26","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$cos(2x)=2cos^2-1$ 공식 기억하고 상황에 맞게 식변형 할 수 있어야 함,치환적분으로 인해서 엑스 계수의 역수 앞으로 나가서 곱해지는거(치환한 문자 미분 생각) 기억하기","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx1umi9ye4hi96","t":1795957331974,"type":"note","pid":"5CA29","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$1/cos=sec,sec^2=tan$기억하기ㅣㅣㅣㅣㅣㅣ","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx1v9sukzlh7gz","t":1795958418764,"type":"note","pid":"5CA46","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$부분적분 기억하기.두 식이 곱해져있고 한쪽 미분하면 쉬워질 때 사용$","stuck":"","idea":"","signal":"","ch":"5"},
-{"id":"mx1vfhesnoht64","t":1795958683876,"type":"note","pid":"5CA53","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$얘도 부분적분$$0아아ㅏ아아아아아아아아아ㅏ아아아아아ㅏㅇ$","stuck":"","idea":"","signal":"","ch":"5"}
+{"id":"mx1vfhesnoht64","t":1795958683876,"type":"note","pid":"5CA53","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$얘도 부분적분$$0아아ㅏ아아아아아아아아아ㅏ아아아아아ㅏㅇ$","stuck":"","idea":"","signal":"","ch":"5"},
+{"id":"mx1vs2ax5mjh2l","t":1795959270825,"type":"note","pid":"5CA55","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"계산실수주의………………………","stuck":"","idea":"","signal":"","ch":"5"}
 ]}
