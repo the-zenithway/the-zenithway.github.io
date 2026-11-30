@@ -481,5 +481,6 @@
 {"id":"mx1vfhesnoht64","t":1795958683876,"type":"note","pid":"5CA53","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$얘도 부분적분$$0아아ㅏ아아아아아아아아아ㅏ아아아아아ㅏㅇ$","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx1vs2ax5mjh2l","t":1795959270825,"type":"note","pid":"5CA55","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"계산실수주의………………………","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx1w15otrw68e8","t":1795959695117,"type":"note","pid":"5CA56","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$$치환적분.왜냐?lnv미분하면 1/v.","stuck":"","idea":"","signal":"","ch":"5"},
-{"id":"mx3hw19xfgpkvq","t":1796056873845,"type":"note","pid":"5CA58","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$분자가 문보의 미분값 또는 그 상수배인가를 고려해서 ln을 쓸지 역탄젠트 쓸지 결정$","stuck":"","idea":"","signal":"","ch":"5"}
+{"id":"mx3hw19xfgpkvq","t":1796056873845,"type":"note","pid":"5CA58","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$분자가 문보의 미분값 또는 그 상수배인가를 고려해서 ln을 쓸지 역탄젠트 쓸지 결정$","stuck":"","idea":"","signal":"","ch":"5"},
+{"id":"mx3ip1c3cddrxv","t":1796058226947,"type":"note","pid":"5CA62","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$ln\\left |sec u \\right|+C=-ln\\left |cosu \\right|+C$","stuck":"","idea":"","signal":"","ch":"5"}
 ]}
