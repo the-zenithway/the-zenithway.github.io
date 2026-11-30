@@ -487,5 +487,6 @@
 {"id":"mx3kegf8inbhsr","t":1796061092516,"type":"note","pid":"5CA74","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$(1-sin)분모분자에ㅜ 곱해서 식변형……………..$","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx3l0ir5oiuvgd","t":1796062121969,"type":"note","pid":"5CA77","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$미분 한 번 더 할때 상수C 미분도 생각(속도에서 위치)$","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx3l84d9qea80x","t":1796062476573,"type":"note","pid":"5CA78","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$가속도=속도변화율/시간변화율$","stuck":"","idea":"","signal":"","ch":"5"},
-{"id":"mx3lmidcrda28g","t":1796063147904,"type":"note","pid":"5CA79","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$중간에 부분분수 분해 1/(x-1)(x+1)=A/(x-1)+B/(x+1)기억하기$","stuck":"","idea":"","signal":"","ch":"5"}
+{"id":"mx3lmidcrda28g","t":1796063147904,"type":"note","pid":"5CA79","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$중간에 부분분수 분해 1/(x-1)(x+1)=A/(x-1)+B/(x+1)기억하기$","stuck":"","idea":"","signal":"","ch":"5"},
+{"id":"mx3lmy6axhj2ts","t":1796063168386,"type":"msg","from":"student","kind":"message","text":"$5c리뷰 끝$"}
 ]}
