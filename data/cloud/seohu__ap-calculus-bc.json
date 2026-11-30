@@ -484,5 +484,6 @@
 {"id":"mx3hw19xfgpkvq","t":1796056873845,"type":"note","pid":"5CA58","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$분자가 문보의 미분값 또는 그 상수배인가를 고려해서 ln을 쓸지 역탄젠트 쓸지 결정$","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx3ip1c3cddrxv","t":1796058226947,"type":"note","pid":"5CA62","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$ln\\left |sec u \\right|+C=-ln\\left |cosu \\right|+C$","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx3k17qzk7dgvr","t":1796060474747,"type":"note","pid":"5CA71","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$e의 lnu승=u기억!!!!!/ln(u^2)=2lnu$","stuck":"","idea":"","signal":"","ch":"5"},
-{"id":"mx3kegf8inbhsr","t":1796061092516,"type":"note","pid":"5CA74","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$(1-sin)분모분자에ㅜ 곱해서 식변형……………..$","stuck":"","idea":"","signal":"","ch":"5"}
+{"id":"mx3kegf8inbhsr","t":1796061092516,"type":"note","pid":"5CA74","src":"C","track":"actual","miss":"","approach":"","nkind":"other","text":"$(1-sin)분모분자에ㅜ 곱해서 식변형……………..$","stuck":"","idea":"","signal":"","ch":"5"},
+{"id":"mx3l0ir5oiuvgd","t":1796062121969,"type":"note","pid":"5CA77","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$미분 한 번 더 할때 상수C 미분도 생각(속도에서 위치)$","stuck":"","idea":"","signal":"","ch":"5"}
 ]}
