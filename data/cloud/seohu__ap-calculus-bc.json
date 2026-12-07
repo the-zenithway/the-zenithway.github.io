@@ -489,5 +489,6 @@
 {"id":"mx3l84d9qea80x","t":1796062476573,"type":"note","pid":"5CA78","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$가속도=속도변화율/시간변화율$","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx3lmidcrda28g","t":1796063147904,"type":"note","pid":"5CA79","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$중간에 부분분수 분해 1/(x-1)(x+1)=A/(x-1)+B/(x+1)기억하기$","stuck":"","idea":"","signal":"","ch":"5"},
 {"id":"mx3lmy6axhj2ts","t":1796063168386,"type":"msg","from":"student","kind":"message","text":"$5c리뷰 끝$"},
-{"id":"mxdimhv5574ba4","t":1796662770161,"type":"c_answer","ch":"6","pid":"6CA1","answer":"C","correct":true,"conf":"","ms":141285,"ctx":"chapter","sess":"mxdijgufo146tr"}
+{"id":"mxdimhv5574ba4","t":1796662770161,"type":"c_answer","ch":"6","pid":"6CA1","answer":"C","correct":true,"conf":"","ms":141285,"ctx":"chapter","sess":"mxdijgufo146tr"},
+{"id":"mxdj0vndr199qt","t":1796663441209,"type":"c_answer","ch":"6","pid":"6CA2","answer":"B","correct":true,"conf":"","ms":666813,"ctx":"chapter","sess":"mxdijgufo146tr"}
 ]}
