@@ -1,5 +1,17 @@
 [
   {
+    "id": "signup_1796722022667_9mkqor",
+    "receivedAt": "2026-12-08T09:27:02.667Z",
+    "status": "Approved",
+    "role": "student",
+    "username": "kkjj1234",
+    "name": "kwonjinyang",
+    "email": "kwon7877@gmail.com",
+    "passwordHash": "pbkdf2$210000$76b4b1b99c4d3d603bfe09815bfe87c5$8d1ee67f251d205715db604bf5e448522c897170206b29fbf34272f95b90816c",
+    "decidedAt": "2026-12-08T09:27:02.667Z",
+    "decidedBy": "auto"
+  },
+  {
     "id": "signup_1794998793097_govl8c",
     "receivedAt": "2026-11-18T10:46:33.097Z",
     "status": "Approved",
