@@ -2654,6 +2654,13 @@ const STUDENTS = [
         "roadmap": []
       }
     ]
+  },
+  {
+    "username": "kkjj1234",
+    "name": "kwonjinyang",
+    "passwordHash": "pbkdf2$210000$76b4b1b99c4d3d603bfe09815bfe87c5$8d1ee67f251d205715db604bf5e448522c897170206b29fbf34272f95b90816c",
+    "email": "kwon7877@gmail.com",
+    "courses": []
   }
 ];
 
