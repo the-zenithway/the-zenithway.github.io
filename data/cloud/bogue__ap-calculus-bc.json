@@ -450,5 +450,6 @@
 {"id":"mxhmw1otz93r6q","t":1796911798925,"type":"flag","ch":"8","pid":"8CB15","on":false},
 {"id":"mxhn26179odyxq","t":1796912084491,"type":"note","pid":"8CB19","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$i wanted to double check , but now im sure$","stuck":"","idea":"","signal":"","ch":"8"},
 {"id":"mxhn4ux5thsj1d","t":1796912210057,"type":"note","pid":"8CB20","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$idk  why this was marked$","stuck":"","idea":"","signal":"","ch":"8"},
-{"id":"mxhn8gcfz6ngu0","t":1796912377791,"type":"note","pid":"9CA8","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$this is another easy question idk how i got this worng$","stuck":"","idea":"","signal":"","ch":"9"}
+{"id":"mxhn8gcfz6ngu0","t":1796912377791,"type":"note","pid":"9CA8","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$this is another easy question idk how i got this worng$","stuck":"","idea":"","signal":"","ch":"9"},
+{"id":"mxhncagj7ryia0","t":1796912556787,"type":"note","pid":"9CA15","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$idk how i got this wrong$","stuck":"","idea":"","signal":"","ch":"9"}
 ]}
