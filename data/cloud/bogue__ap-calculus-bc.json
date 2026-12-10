@@ -446,5 +446,6 @@
 {"id":"mxhmektd6rmziv","t":1796910983905,"type":"note","pid":"7TA24","src":"M","track":"careless","miss":"","approach":"","nkind":"other","text":"$i just wanted to double check agian$","stuck":"","idea":"","signal":"","ch":"7"},
 {"id":"mxhmh0ys45sokr","t":1796911098148,"type":"note","pid":"7TA26","src":"M","track":"careless","miss":"","approach":"","nkind":"other","text":"$this is easy i think at the time i js forgot the lenth cof curve formula and watned to double check after $","stuck":"","idea":"","signal":"","ch":"7"},
 {"id":"mxhmkt40r6jpae","t":1796911274592,"type":"note","pid":"7TB11","src":"M","track":"careless","miss":"","approach":"","nkind":"other","text":"$i think i just wanted to doulbe check the formula after the test.$","stuck":"","idea":"","signal":"","ch":"7"},
-{"id":"mxhmonlrl5n14v","t":1796911454079,"type":"note","pid":"8CB5","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$i forgot to square the radius$","stuck":"","idea":"","signal":"","ch":"8"}
+{"id":"mxhmonlrl5n14v","t":1796911454079,"type":"note","pid":"8CB5","src":"C","track":"careless","miss":"","approach":"","nkind":"other","text":"$i forgot to square the radius$","stuck":"","idea":"","signal":"","ch":"8"},
+{"id":"mxhmw1otz93r6q","t":1796911798925,"type":"flag","ch":"8","pid":"8CB15","on":false}
 ]}
