@@ -1,5 +1,17 @@
 [
   {
+    "id": "signup_1797123247429_eewu5h",
+    "receivedAt": "2026-12-13T00:54:07.429Z",
+    "status": "Approved",
+    "role": "student",
+    "username": "mansu1976",
+    "name": "Kim Mansu",
+    "email": "cebuciajp01@gmail.com",
+    "passwordHash": "pbkdf2$210000$a33907d1d786b98f43393192f9d6cf70$dfe03d1772303234bf2c4e6e28bce85bbc021c8eb91d18fbe2f97e62d1bfa26a",
+    "decidedAt": "2026-12-13T00:54:07.429Z",
+    "decidedBy": "auto"
+  },
+  {
     "id": "signup_1796722022667_9mkqor",
     "receivedAt": "2026-12-08T09:27:02.667Z",
     "status": "Approved",
