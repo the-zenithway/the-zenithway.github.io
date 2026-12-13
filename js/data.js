@@ -2667,7 +2667,17 @@ const STUDENTS = [
     "name": "Kim Mansu",
     "passwordHash": "pbkdf2$210000$a33907d1d786b98f43393192f9d6cf70$dfe03d1772303234bf2c4e6e28bce85bbc021c8eb91d18fbe2f97e62d1bfa26a",
     "email": "cebuciajp01@gmail.com",
-    "courses": []
+    "courses": [
+      {
+        "id": "ap-calculus-bc",
+        "name": "AP Calculus BC",
+        "icon": "calculus",
+        "selfStudy": true,
+        "feedback": [],
+        "cheatSheet": [],
+        "roadmap": []
+      }
+    ]
   }
 ];
 
