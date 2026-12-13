@@ -2661,6 +2661,13 @@ const STUDENTS = [
     "passwordHash": "pbkdf2$210000$76b4b1b99c4d3d603bfe09815bfe87c5$8d1ee67f251d205715db604bf5e448522c897170206b29fbf34272f95b90816c",
     "email": "kwon7877@gmail.com",
     "courses": []
+  },
+  {
+    "username": "mansu1976",
+    "name": "Kim Mansu",
+    "passwordHash": "pbkdf2$210000$a33907d1d786b98f43393192f9d6cf70$dfe03d1772303234bf2c4e6e28bce85bbc021c8eb91d18fbe2f97e62d1bfa26a",
+    "email": "cebuciajp01@gmail.com",
+    "courses": []
   }
 ];
 
