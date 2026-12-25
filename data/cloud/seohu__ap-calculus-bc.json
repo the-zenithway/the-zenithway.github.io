@@ -549,5 +549,6 @@
 {"id":"mxiz1gi5hf2k8v","t":1796992672973,"type":"c_answer","ch":"6","pid":"6CB13","answer":"C","correct":false,"conf":"","ms":142538,"ctx":"chapter","sess":"mxic7mu3qs4tle"},
 {"id":"mxiz997axzarfn","t":1796993036758,"type":"c_answer","ch":"6","pid":"6CB14","answer":"B","correct":true,"conf":"","ms":260790,"ctx":"chapter","sess":"mxic7mu3qs4tle"},
 {"id":"mxizn1aj5i8a80","t":1796993679691,"type":"c_answer","ch":"6","pid":"6CB15","answer":"C","correct":true,"conf":"","ms":641811,"ctx":"chapter","sess":"mxic7mu3qs4tle"},
-{"id":"my2prkp0o74uvv","t":1798186418820,"type":"c_answer","ch":"7","pid":"7CA1","answer":"B","correct":false,"conf":"","ms":615646,"ctx":"chapter","sess":"my2pednnlpiysy"}
+{"id":"my2prkp0o74uvv","t":1798186418820,"type":"c_answer","ch":"7","pid":"7CA1","answer":"B","correct":false,"conf":"","ms":615646,"ctx":"chapter","sess":"my2pednnlpiysy"},
+{"id":"my2pznf0xxp9hg","t":1798186795596,"type":"c_answer","ch":"7","pid":"7CA2","answer":"D","correct":false,"conf":"","ms":204430,"ctx":"chapter","sess":"my2pednnlpiysy"}
 ]}
